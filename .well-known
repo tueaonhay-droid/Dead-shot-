@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.tueaonhay_droid.twa",
+        "sha256_cert_fingerprints": ["32:34:37:F6:A3:A9:A2:1D:DF:0E:E3:8C:D6:6C:6F:84:51:80:1F:AD:52:3E:13:E9:F7:04:A0:C5:3F:F7:CD:A9"]
+      }
+    }]
